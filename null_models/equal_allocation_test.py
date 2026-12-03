@@ -47,12 +47,12 @@ from scipy.stats import spearmanr
 
 PLATFORMS = {
     "desktop": {
-        "data_path": "/scratch/work/mohammm15/New_project/notebook/Anonymized_data/desktop.parquet",
+        "data_path": "xxx",
         "entity": "domain",
         "session_gap": 741,
     },
     "mobile_apps": {
-        "data_path": "/scratch/work/mohammm15/New_project/notebook/Anonymized_data/mobile.parquet",
+        "data_path": "xx",
         "entity": "app_id",
         "session_gap": 423,
     },
