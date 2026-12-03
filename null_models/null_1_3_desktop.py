@@ -73,7 +73,7 @@ from scipy.stats import spearmanr
 
 #Change path to the desktop  
 
-DATA_PATH = "/scratch/work/mohammm15/New_project/notebook/Anonymized_data/desktop.parquet"
+DATA_PATH = "xx"
 OUTPUT_DIR = "qualifying_episode_depth_null_models_multidef"
 
 PARTICIPANT_COL = "pid"
