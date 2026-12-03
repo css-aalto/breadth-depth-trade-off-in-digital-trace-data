@@ -72,7 +72,7 @@ from scipy.stats import spearmanr
 # =============================================================
 #Change path to the  mobile data
 
-DATA_PATH = "/scratch/work/mohammm15/New_project/notebook/Anonymized_data/mobile.parquet"
+DATA_PATH = "xxx"
 OUTPUT_DIR = "qualifying_episode_depth_null_models_multidef"
 
 PARTICIPANT_COL = "pid"
