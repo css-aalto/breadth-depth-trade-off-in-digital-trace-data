@@ -49,7 +49,7 @@ Paths are placeholders (`'xx'`, `'xxx'`, or `Anonymized_data/...`). Edit them at
 
 ## Running the code
 
-1. Install the requirements (Python 3, tested versions are not pinned yet):
+1. Install the requirements (Python 3):
    ```
    pip install numpy pandas pyarrow scipy statsmodels scikit-learn matplotlib jupyter
    ```
